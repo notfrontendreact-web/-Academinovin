@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "articles": "Articles",
+    "about": "About Us",
+    "search": "Search",
+    "login": "Login | Sign Up"
+  },
+  "hero": {
+    "badge": "Over 100,000 students trust us",
+    "title1": "Learn Programming",
+    "titleHighlight": "with the Best Instructors",
+    "description": "From beginner to professional, with real-world projects and 24/7 support. Build your career path with Navin Academy.",
+    "cta": "View Courses",
+    "guide": "Learning Path Guide",
+    "students": "Active Students",
+    "courseCount": "Courses",
+    "instructors": "Expert Instructors",
+    "hours": "Hours of Content"
+  },
+  "categories": {
+    "title": "Course Categories",
+    "subtitle": "Choose your learning path based on your interests and career goals",
+    "courses": "courses"
+  },
+  "whyUs": {
+    "title": "Why Navin Academy?",
+    "subtitle": "What makes us different from other learning platforms",
+    "projectBased": { "title": "Project-Based", "desc": "All courses include real-world practical projects" },
+    "support": { "title": "24/7 Support", "desc": "Our support team is always by your side" },
+    "experts": { "title": "Expert Instructors", "desc": "Instructors with years of industry and teaching experience" },
+    "updated": { "title": "Always Updated", "desc": "Course content is regularly updated" }
+  },
+  "courseSection": {
+    "popular": { "title": "Popular Courses", "subtitle": "Most popular courses at the academy" },
+    "newest": { "title": "Newest Courses", "subtitle": "Recently added courses" },
+    "viewAll": "View All"
+  },
+  "courseCard": {
+    "new": "New",
+    "discount": "% OFF",
+    "lessons": "lessons",
+    "students": "students",
+    "reviews": "reviews",
+    "toman": "Toman"
+  },
+  "coursesPage": {
+    "title": "All Courses",
+    "subtitle": "courses",
+    "chooseBest": "Choose the best one from {total} courses",
+    "searchPlaceholder": "Search courses...",
+    "allCategories": "All Categories",
+    "newest": "Newest",
+    "popular": "Most Popular",
+    "rating": "Highest Rated",
+    "cheapest": "Lowest Price",
+    "notFound": "No courses found",
+    "notFoundDesc": "Change your filters or try a different search term"
+  },
+  "courseDetail": {
+    "about": "About this course",
+    "whatYouLearn": "What you'll learn",
+    "project": "Complete real-world projects",
+    "certificate": "Receive a certificate of completion",
+    "support247": "Lifetime support",
+    "syllabus": "Course Syllabus",
+    "lesson": "Lesson",
+    "duration": "Duration",
+    "lessonCount": "Total Lessons",
+    "studentCount": "Students",
+    "level": "Level",
+    "enroll": "Enroll Now",
+    "addCart": "Add to Cart",
+    "related": "Related Courses",
+    "reviews": "reviews"
+  },
+  "footer": {
+    "description": "Navin Academy is an online programming and technology learning platform. Highest quality courses by Iran's best instructors.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contact": "Contact Us",
+    "copyright": "All rights reserved",
+    "academy": "Navin Academy",
+    "catProgramming": "Programming",
+    "catWeb": "Web Development",
+    "catDataScience": "Data Science",
+    "catMobile": "Mobile",
+    "year": "2024"
+  },
+  "cta": {
+    "title": "Ready to start learning?",
+    "description": "Sign up now and join over 100,000 students at Navin Academy.",
+    "button": "Start Learning"
+  }
+}
